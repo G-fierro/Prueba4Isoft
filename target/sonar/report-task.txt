@@ -1,0 +1,6 @@
+projectKey=prueba4isoft
+serverUrl=http://localhost:9000
+serverVersion=26.12.0.136340
+dashboardUrl=http://localhost:9000/dashboard?id=prueba4isoft
+ceTaskId=1d3afa94-2cdf-4253-8f96-a2719197ca81
+ceTaskUrl=http://localhost:9000/api/ce/task?id=1d3afa94-2cdf-4253-8f96-a2719197ca81
